@@ -1,0 +1,90 @@
+THIRD-PARTY NOTICES — fpw-engine-inprocess
+===========================================
+
+FreePDFWorld's `fpw-engine-inprocess` service incorporates the following
+third-party libraries. Where a dependency is offered under dual licenses,
+the license election used for compatibility with GNU AGPL-3.0 is explicitly
+stated below.
+
+Note: Verify all upstream copyright and NOTICE texts from the respective
+project distributions before publishing a standalone release bundle.
+
+---------------------------------------------------------------------------
+1. Dual-Licensed Dependencies — Explicit License Elections
+---------------------------------------------------------------------------
+
+* ch.qos.logback:logback-classic:1.2.12
+  ch.qos.logback:logback-core:1.2.12
+  Available under: EPL-1.0 OR LGPL-2.1
+  ELECTED LICENSE: GNU Lesser General Public License v2.1 (LGPL-2.1)
+  Rationale: Selected for compatibility with GNU AGPL-3.0.
+  Project: https://logback.qos.ch/
+
+* jakarta.annotation:jakarta.annotation-api:1.3.5
+  Available under: EPL-2.0 OR GPL-2.0 with Classpath Exception
+  ELECTED LICENSE: GPL-2.0 with Classpath Exception
+  Rationale: Selected for compatibility with GNU AGPL-3.0.
+  Project: https://projects.eclipse.org/projects/ee4j.ca
+
+---------------------------------------------------------------------------
+2. AGPL-3.0 Dependencies (Network Copyleft)
+---------------------------------------------------------------------------
+
+* com.itextpdf:itext7-core:7.2.5
+  (barcodes, commons, font-asian, forms, hyph, io, kernel, layout, pdfa,
+   styled-xml-parser, svg)
+* com.itextpdf:sign:7.2.5
+* com.itextpdf:cleanup:3.0.2
+  License: GNU Affero General Public License v3.0 (AGPL-3.0)
+  Project: https://itextpdf.com/
+
+---------------------------------------------------------------------------
+3. Permissive Dependencies (Apache-2.0 / MIT / BSD / CC0)
+---------------------------------------------------------------------------
+
+* org.apache.pdfbox:pdfbox:2.0.30
+  org.apache.pdfbox:pdfbox-tools:2.0.30
+  org.apache.pdfbox:pdfbox-debugger:2.0.30
+  org.apache.pdfbox:fontbox:2.0.30
+  License: Apache License 2.0 (https://pdfbox.apache.org/)
+
+* org.bouncycastle:bcprov-jdk15on:1.70
+  org.bouncycastle:bcpkix-jdk15on:1.70
+  org.bouncycastle:bcutil-jdk15on:1.70
+  License: Bouncy Castle License (MIT-style) (https://www.bouncycastle.org/)
+
+* net.coobird:thumbnailator:0.4.20
+  License: MIT License (https://github.com/coobird/thumbnailator)
+
+* io.github.darkxanter:webp-imageio:0.3.3
+  License: Apache License 2.0 (bundles native libwebp under BSD-3-Clause)
+  Project: https://github.com/darkxanter/webp-imageio
+
+* commons-io:commons-io:2.15.1
+* org.apache.commons:commons-imaging:1.0-alpha1
+* commons-logging:commons-logging:1.2
+  License: Apache License 2.0 (https://commons.apache.org/)
+
+* io.github.java-diff-utils:java-diff-utils:4.12
+  License: Apache License 2.0 (https://github.com/java-diff-utils/java-diff-utils)
+
+* org.springframework.boot:*:2.7.18
+* org.springframework:*:5.3.31
+* org.apache.tomcat.embed:*:9.0.83
+* com.fasterxml.jackson.*:2.13.5
+* org.hibernate.validator:hibernate-validator:6.2.5.Final
+* jakarta.validation:jakarta.validation-api:2.0.2
+* io.micrometer:micrometer-core:1.9.17
+* org.yaml:snakeyaml:1.30
+* org.apache.logging.log4j:log4j-api:2.17.2 / log4j-to-slf4j:2.17.2
+* com.fasterxml:classmate:1.5.1
+* org.jboss.logging:jboss-logging:3.4.3.Final
+  License: Apache License 2.0
+
+* org.slf4j:slf4j-api:1.7.36 / jul-to-slf4j:1.7.36
+* org.projectlombok:lombok (compile-time only)
+  License: MIT License
+
+* org.hdrhistogram:HdrHistogram:2.1.12
+* org.latencyutils:LatencyUtils:2.0.3
+  License: Public Domain (CC0-1.0) / BSD-2-Clause
